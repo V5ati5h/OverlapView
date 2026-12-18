@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.v5ati5h.overlap">
+
+    <application>
+        <!-- OverlapView is a non-visible extension; no manifest components are required. -->
+    </application>
+
+</manifest>

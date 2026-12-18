@@ -1,0 +1,12 @@
+# This is the version name of your extension. You should update it everytime you
+# publish a new version of your extension.
+version: '5.0.0'
+
+# The minimum Android SDK level your extension supports.
+min_sdk: 21
+
+# Homepage of your extension.
+homepage: https://github.com/V5ati5h/OverlapView
+
+# OverlapView has no external dependencies; it only uses the App Inventor runtime
+# and standard Android views.
